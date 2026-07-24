@@ -13,7 +13,7 @@ New to Claude? Start with the [beginner guide for real estate agents](https://th
 3. **[`fair-housing-overlay`](skills/fair-housing-overlay/)** — The compliance foundation. Load it alongside any skill so your AI output stays Fair-Housing safe. [How it works.](https://theprosperityagent.com/ai-tools/brand-voice/)
 4. **[`quick-start-3-wins`](skills/quick-start-3-wins/)** — Three workflows you can run in your first 15 minutes with Claude. [How it works.](https://theprosperityagent.com/ai-tools/claude-code/)
 
-Want the bigger picture? See [15 Claude Skills for Real Estate Agents](https://theprosperityagent.com/2026/06/claude-skills-for-real-estate-agents/) for the full list of jobs Claude can run.
+Want the bigger picture? See [15 Claude Skills for Real Estate Agents](https://theprosperityagent.com/2026/06/15-claude-skills-for-real-estate-agents/) for the full list of jobs Claude can run.
 
 ## MLS integration with Claude Code
 
@@ -42,6 +42,8 @@ The agents who partner with Al & Victoria get the advanced set: the work that ru
 
 That is the difference between using AI and handing it the wheel. See [Our Stack](https://theprosperityagent.com/claude-code-for-real-estate-agents/), or if you want that built for your business, reach out at [theprosperityagent.com](https://theprosperityagent.com).
 
+To be straight with you: partnering means joining eXp Realty and naming us as your sponsor, and we receive revenue share when you do. The four skills above are free and MIT licensed either way — they are yours whether you ever talk to us or not.
+
 ## Compliance baked in
 
 Every skill here is built to be Fair Housing compliant, TCPA-aware, and MLS-rule respecting by default: no school references, no demographic targeting, no scarcity language that hurts MLS data quality, and always positive. We do not knock a town, builder, platform, or competing agent.
@@ -55,6 +57,9 @@ MIT. Use it, fork it, modify it, ship it. If you build something on top, tag us 
 ## Built by
 
 **Al & Victoria Pinder** · The Prosperity Agent · ICON Agents, eXp Realty
+Licensed real estate agents, eXp Realty · NC Real Estate Licenses #334543 and #335051
 [theprosperityagent.com](https://theprosperityagent.com)
+
+Not affiliated with or endorsed by Anthropic. Claude and Claude Code are products of Anthropic.
 
 Companion to the [Claude Code for Realtors](https://youtube.com/@theprosperityagents) series.
