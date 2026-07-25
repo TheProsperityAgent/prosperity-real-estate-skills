@@ -15,6 +15,14 @@ New to Claude? Start with the [beginner guide for real estate agents](https://th
 
 Want the bigger picture? See [15 Claude Skills for Real Estate Agents](https://theprosperityagent.com/2026/06/15-claude-skills-for-real-estate-agents/) for the full list of jobs Claude can run.
 
+## Example output
+
+Real run of `listing-description` with `fair-housing-overlay` loaded. Input: a $385K 4-bed/2.5-bath, 2,150 sq ft, 0.6-acre lot, built 2018, primary on main, screened porch, fenced yard.
+
+> Four-bedroom plan with the primary suite on the main level and a screened back porch that opens to a level, fenced backyard. Three more bedrooms upstairs plus a bonus room give you flex space for an office or playroom. Two-and-a-half baths, 2,150 square feet on a 0.6-acre lot. Built in 2018 — recent systems and current finishes throughout. Indoor flow is open from the kitchen through the family room to the screened porch, and the main-level primary makes single-story living right there if you want it. Hardwood floors on the main level, granite counters, stainless appliances. Twelve minutes to the regional medical center.
+
+145 words — at the MLS cap, zero clichés, zero Fair Housing violations. The hand-written "before" version of this same listing had **eleven separate compliance issues** ("great schools," "family-friendly," "won't last long"...). Full side-by-side with every violation annotated: [`skills/listing-description/examples/before-after.md`](skills/listing-description/examples/before-after.md). Every skill in this repo ships with its own `examples/` folder — before/after runs and failure modes, not just instructions.
+
 ## MLS integration with Claude Code
 
 The [`connect-mls-to-claude`](skills/connect-mls-to-claude/) skill is how you give Claude your real numbers. Export your MLS and county data, load it, and Claude can build market reports, run comps, and analyze a listing from the actual data instead of guessing. It is the connector most agents are missing. [Full walkthrough.](https://theprosperityagent.com/ai-tools/mls-county-data/)
