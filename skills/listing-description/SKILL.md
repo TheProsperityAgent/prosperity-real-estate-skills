@@ -60,7 +60,7 @@ Write the description.
 
 See [`examples/`](examples/) for two anonymized real-world outputs:
 - A $300-400K Springfield home (suburban, screened porch)
-- A $200K-under Pitt-County rural home (acreage, workshop)
+- A $200K-under rural-county home (acreage, workshop)
 
 Both are 145 words exactly. Both pass MLS feed filters. Both have FH-compliant local-life closing lines.
 

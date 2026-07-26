@@ -83,14 +83,14 @@ The overlay distinguishes "consent unknown" (refuses) from "consent on file" (pr
 
 ## 8. Always-positive rule blocks legitimate market commentary
 
-**Symptom:** You want to write "Springfield's median sold price is up 4.2% YoY, while neighboring Pitt County's is flat" — neutral market data. Overlay refuses because it reads "while [town] is flat" as knocking that town.
+**Symptom:** You want to write "Springfield's median sold price is up 4.2% YoY, while the neighboring county's is flat" — neutral market data. Overlay refuses because it reads "while [town] is flat" as knocking that town.
 
 **Why:** Pattern was over-broad on "X is flat / X is down".
 
 **Fix:** Frame neutrally without comparative language:
 ```
 Springfield's median sold price: $339K (+4.2% YoY).
-Pitt County's median sold price: $295K (flat YoY).
+The neighboring county's median sold price: $295K (flat YoY).
 ```
 Two facts, no comparison phrase. Both numbers cited.
 
